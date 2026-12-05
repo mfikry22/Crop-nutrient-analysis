@@ -5,8 +5,10 @@ Practice project: cleaning and analyzing real agricultural data with spreadsheet
 ## The question
 How does fertilizer and nutrient use relate to crop yield, and where does Egypt sit compared with similar countries?
 
-## Data
-Public data from FAOSTAT: fertilizer use and cereal yield, 2010 to 2023. Raw export goes in data/, cleaned version in data/clean/.
+
+**Data:** World Bank World Development Indicators, indicators AG.CON.FERT.ZS (fertilizer consumption, kg per hectare of arable land) and AG.YLD.CREL.KG (cereal yield, kg per hectare), for Egypt, Morocco, Turkey, Spain, Brazil, India and the Netherlands, 2010-2023. The original source behind these two indicators is FAO (FAOSTAT), republished by the World Bank.
+
+**Files:** crop_yield_fertilizer_raw-5ec45f53.csv is the untouched download (98 rows, 5 columns, full source precision); crop_yield_fertilizer_clean.csv is the cleaned panel used in the analysis (same 98 rows, short country names, values rounded to 2 decimals); queries.sql rebuilds the SQLite table from the clean CSV and runs the seven analysis queries.
 
 ## Steps
 1. Export the raw data
